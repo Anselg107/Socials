@@ -1,4 +1,4 @@
-# Social
+# Socials
 
 Two pass-the-phone party word games in one app. Pick one from the main menu.
 
